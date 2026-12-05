@@ -27,6 +27,7 @@ AI
 - [AvenueDelIA](https://avenuedelia.com/fr/)
 - [BDM - IA](https://www.blogdumoderateur.com/ia/)
 - [CodeLynx.dev](https://codelynx.dev)
+- [Futuretools.io](https://futuretools.io/)
 
 General
 - [Alsacreations.com](https://www.alsacreations.com)

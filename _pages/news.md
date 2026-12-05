@@ -28,6 +28,7 @@ AI
 - [BDM - IA](https://www.blogdumoderateur.com/ia/)
 - [CodeLynx.dev](https://codelynx.dev)
 - [Futuretools.io](https://futuretools.io/)
+- [Thefrenchbot.com](https://thefrenchbot.com/blog)
 
 General
 - [Alsacreations.com](https://www.alsacreations.com)
